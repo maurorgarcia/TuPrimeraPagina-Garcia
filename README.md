@@ -13,9 +13,17 @@ Este es mi proyecto para la tercera entrega del curso de Python. Hice una web co
 2. Correr el servidor: `python manage.py runserver`
 3. Entrar a: `http://127.0.0.1:8000/`
 
+## Dónde están las funcionalidades:
+Todas las funciones están en la barra de navegación (menú superior):
+*   **Inicio**: Muestra los artículos y comentarios guardados.
+*   **+ Autor, + Post, + Comento**: Son los 3 formularios para cargar datos.
+*   **🔍 Buscar**: Es el buscador en la base de datos.
+
 ## Orden para testear:
-Primero hay que crear un **Autor** (porque el artículo necesita uno). Después podés crear el **Artículo** y por último dejarle un **Comentario**.
-Para probar el buscador, escribí alguna palabra que esté en el título del artículo que creaste.
+1. Ir a **+ Autor** y crear uno.
+2. Ir a **+ Post** y crear un artículo seleccionando el autor que creaste.
+3. Ir a **+ Comento** para agregar una opinión a ese post.
+4. Usar el botón de **Buscar** para encontrar el artículo por su título.
 
 Cualquier cosa me avisan!
 Mauro.
