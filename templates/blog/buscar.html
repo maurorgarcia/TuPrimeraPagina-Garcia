@@ -30,6 +30,18 @@
                 <p class="excerpt"><em>{{ articulo.subtitulo }}</em></p>
             {% endif %}
             <p class="excerpt">{{ articulo.cuerpo|truncatewords:40 }}</p>
+
+            {% if articulo.comentarios.all %}
+                <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border);">
+                    <p style="font-size: 0.8rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">Comentarios:</p>
+                    {% for comment in articulo.comentarios.all %}
+                        <div style="margin-bottom: 0.75rem;">
+                            <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 0.1rem;">{{ comment.nombre_usuario }}</p>
+                            <p style="font-size: 0.9rem; color: var(--text-secondary);">{{ comment.contenido }}</p>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
         </div>
         {% endfor %}
     {% else %}
