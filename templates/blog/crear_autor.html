@@ -26,7 +26,8 @@
         </div>
         {% endfor %}
 
-        <button type="submit" class="btn btn-primary">Crear Autor</button>
+        <button type="submit" class="btn btn-primary">Publicar Artículo</button>
+        <a href="{% url 'blog:inicio' %}" class="btn btn-outline" style="margin-top: 0.5rem; text-decoration: none;">Cancelar</a>
     </form>
 </div>
 {% endblock %}
